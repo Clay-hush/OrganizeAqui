@@ -17,7 +17,3 @@ Biblioteca digital para organizar documentos por categoria, projeto, pasta e eti
 - Marcar documentos como favoritos para acessá-los rapidamente.
 
 Os registros ficam no armazenamento local do navegador.
-
-## Executar localmente
-
-Abra o arquivo `index.html` no navegador.
